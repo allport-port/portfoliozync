@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zync Portfolio</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  display:flex;
+  background:radial-gradient(circle at top,#111,#000);
+  color:#fff;
+}
+
+/* LEFT */
+.left{
+  width:40%;
+  height:100vh;
+  position:fixed;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  backdrop-filter:blur(20px);
+  background:rgba(255,255,255,0.02);
+  border-right:1px solid rgba(255,255,255,0.08);
+}
+
+.pfp{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  border:2px solid #fff;
+  box-shadow:0 0 25px rgba(255,255,255,0.2);
+}
+
+.left h1{
+  margin-top:15px;
+  font-size:38px;
+  letter-spacing:1px;
+}
+
+.desc{
+  margin-top:10px;
+  color:#aaa;
+  font-size:14px;
+}
+
+/* BUTTONS */
+.btn{
+  margin-top:15px;
+  padding:12px 22px;
+  border-radius:30px;
+  text-decoration:none;
+  border:1px solid rgba(255,255,255,0.2);
+  color:#fff;
+  transition:0.3s;
+  display:inline-block;
+  backdrop-filter:blur(10px);
+}
+
+.btn:hover{
+  background:rgba(255,255,255,0.1);
+  box-shadow:0 0 15px rgba(255,255,255,0.2);
+  transform:translateY(-2px);
+}
+
+/* RIGHT */
+.right{
+  margin-left:40%;
+  width:60%;
+  padding:50px;
+}
+
+.section{
+  margin-bottom:50px;
+  animation:fadeUp 0.8s ease;
+}
+
+.section h2{
+  margin-bottom:15px;
+  font-size:24px;
+  border-bottom:1px solid rgba(255,255,255,0.08);
+  padding-bottom:5px;
+}
+
+/* GLASS CARDS */
+.card{
+  background:rgba(255,255,255,0.03);
+  padding:18px;
+  margin:10px 0;
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,0.08);
+  backdrop-filter:blur(15px);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 0 20px rgba(255,255,255,0.1);
+}
+
+ul{
+  list-style:none;
+}
+
+li{
+  padding:6px 0;
+  color:#ccc;
+}
+
+/* Gmail Section */
+.gmail{
+  margin-top:15px;
+  font-size:16px;
+  color:#bbb;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.gmail-icon{
+  width:20px;
+  height:20px;
+  object-fit:contain;
+  filter:drop-shadow(0 0 4px rgba(255,255,255,0.3));
+}
+
+/* ANIMATION */
+@keyframes fadeUp{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  body{flex-direction:column;}
+
+  .left{
+    position:relative;
+    width:100%;
+    height:auto;
+    padding:30px 20px;
+  }
+
+  .right{
+    margin-left:0;
+    width:100%;
+    padding:30px 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- LEFT -->
+<div class="left">
+  <img src="zync.png" class="pfp">
+  <h1>Zync .?</h1>
+
+  <p class="desc">
+    Community Manager • Discord Developer • Security Specialist
+  </p>
+
+  <!-- JOIN BUTTON -->
+  <a href="https://discord.gg/bPjhkcRHT7" target="_blank" class="btn">
+    Contact Me
+  </a>
+
+  <a href="#work" class="btn">
+    View My Work ↓
+  </a>
+</div>
+
+<!-- RIGHT -->
+<div class="right" id="work">
+
+  <div class="section">
+    <h2>About Me</h2>
+    <div class="card">
+      I am Zync, a strategic Community Manager and Security Specialist with over 5 years of management expertise. As the founder of Nexora Studio, I bridge the gap between technical infrastructure and community growth. I partner with creators to build secure, scalable, and highly engaging Discord server ecosystems that protect your assets and foster long-term member loyalty.
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>About My Works</h2>
+    <div class="card">
+      <ul>
+        <li>Managed over 30+ servers</li>
+        <li>65K+ Active members</li>
+        <li>Worked with 15+ creators</li>
+        <li>Secured 25+ communities</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Why Hire Me</h2>
+    <div class="card">
+      <ul>
+        <li>Experienced and Trusted</li>
+        <li>Premium and Secured</li>
+        <li>5 Years of Experience</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Hire Me</h2>
+
+    <a href="https://discord.com/users/1410977677145276488" target="_blank" class="btn">
+      Open Discord Profile
+    </a>
+
+    <!-- Gmail with Logo -->
+    <div class="gmail">
+      <img src="zz.png" class="gmail-icon">
+      business.zync1@gmail.com
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
